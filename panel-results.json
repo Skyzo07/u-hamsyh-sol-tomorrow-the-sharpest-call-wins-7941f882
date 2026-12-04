@@ -1,0 +1,33 @@
+{
+  "competition": "u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882",
+  "candidates": {
+    "C1": "SOL $69.78 at 21:00 WIB Sat 5 Dec 2026: the 3 Dec crash left SOL oversold at $64.20 while SOL/BTC hit a two-week high, so the bounce runs on toward the $69.50-$70.00 midpoint of the last five days' range; wrong if SOL closes below $64.20.",
+    "C2": "SOL trades $69.50-$70.00 at 21:00 WIB Sat 5 Dec 2026, rebounding from the 3 Dec capitulation low near $64.20 on $7.6B of volume while BTC holds above its $50,785 crash low; a close below $64.20 kills the call.",
+    "C5": "SOL closes Sat 5 Dec at $69.78 (21:00 WIB): after the 3 Dec washout to $64.20, SOL is bouncing on record $7.6B volume while BTC bleeds, and the five-day range midpoint at $69.78 is the magnet; below $64.20, wrong.",
+    "C7": "SOL $64.33 at 21:00 WIB Sat 5 Dec 2026: BTC fell another 3.4% today toward its $50,785 crash low and SOL tracks BTC with a 0.67 correlation, so the bounce fades; a close above $70.50 invalidates the call."
+  },
+  "models": [
+    "deepseek-v4-flash-0731-thinking:free",
+    "glm-5.3-flash:free",
+    "nemotron-3-ultra-550b-a55b:free"
+  ],
+  "results": {
+    "deepseek-v4-flash-0731-thinking:free": {
+      "error": "{\"error\":{\"message\":\"The model is currently experiencing high demand or rate limits. Please try again in a few moments. (request id: 202612041142503831419728268d9d6VrYLdazp)\",\"type\":\"rate_limit_exceeded\",\"param\":\"\",\"code\":429}}",
+      "stderr": ""
+    },
+    "glm-5.3-flash:free": {
+      "error": "{\"error\":{\"message\":\"The model is currently experiencing high demand or rate limits. Please try again in a few moments. (request id: 202612041142513476636438268d9d6PvNrFoD9)\",\"type\":\"rate_limit_exceeded\",\"param\":\"\",\"code\":429}}",
+      "stderr": ""
+    },
+    "nemotron-3-ultra-550b-a55b:free": {
+      "raw": "excellent drivers (record volume, range midpoint as magnet, washout), clear invalidation\n- C2 is very close: tight range, great drivers (capitulation, volume, BTC level)\n- C1 is also strong but thesis slightly less specific on volume\n- C7 is good but correlation-based thesis is less actionable than volume/level drivers\n\nRanking: C5 > C2 > C1 > C7\n\nWinner: C5\nMargin over runner-up (C2): Very close, maybe 1 point margin\n\nLet me score precisely:\n\nC1: [10, 10, 9, 10, 10, 10] = overall 10 (average ~9.8)\nC2: [10, 9, 10, 10, 10, 10] = overall 10 (average ~9.8)\nC5: [10, 10, 10, 10, 10, 10] = overall 10\nC7: [10, 10, 9, 10, 10, 9] = overall 9\n\nActually, the overall score should be holistic. C5 gets perfect 10s across all 5 criteria. C2 loses 1 on criterion 2 (range vs single number). C1 loses 1 on criterion 3 (less specific volume data). C7 loses on criterion 3 and overall.\n\nSo:\nC1: [10,10,9,10,10,9] - overall 9 (since one criterion not perfect)\nC2: [10,9,10,10,10,9] - overall 9\nC5: [10,10,10,10,10,10] - overall 10\nC7: [10,10,9,10,10,9] - overall 9\n\nWait, the instruction says \"one overall score 1-10\" - this is separate from the 5 criteria scores. So 6 numbers per candidate.\n\nLet me finalize:"
+    },
+    "qwen3.6-35b-a3b:free": {
+      "error": ""
+    },
+    "mistral-large-4-1t-a52b:free": {
+      "error": ""
+    }
+  }
+}

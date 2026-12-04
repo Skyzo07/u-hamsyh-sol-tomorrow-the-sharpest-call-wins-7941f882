@@ -1,0 +1,25 @@
+SOL/BTC same-day beta (15 obs): 0.502  corr: 0.673
+SOL daily ret stdev: 2.22%  BTC: 2.98%
+SOL/BTC ratio now: 0.001313  vs 2Dec: 0.001214  vs 19Nov: 0.001168
+A naive (tomorrow=today)               MAE $1.14  MAPE 1.62%   (n=11)
+B momentum (repeat today ret)          MAE $1.40  MAPE 1.98%   (n=11)
+C 50% revert to 5d MA                  MAE $1.07  MAPE 1.51%   (n=11)
+C2 full revert to 5d MA                MAE $1.01  MAPE 1.42%   (n=11)
+D BTC-beta 1.2 x BTC today ret         MAE $1.03  MAPE 1.46%   (n=11)
+D2 rolling-10d beta x BTC today        MAE $1.02  MAPE 1.44%   (n=11)
+E 50% reverse 2-day move               MAE $1.16  MAPE 1.64%   (n=11)
+F midpoint last-5d range               MAE $0.93  MAPE 1.32%   (n=11)
+G avg(C, D-beta1.2)                    MAE $1.01  MAPE 1.44%   (n=11)
+H avg(C, D, E)                         MAE $1.05  MAPE 1.49%   (n=11)
+I 3d MA                                MAE $1.20  MAPE 1.69%   (n=11)
+
+Per-day detail for best candidates (forecast vs actual):
+C [('24Nov', 70.92, 71.99), ('25Nov', 71.46, 69.62), ('26Nov', 69.93, 70.38), ('27Nov', 70.47, 70.97), ('28Nov', 70.84, 71.59), ('29Nov', 71.25, 70.46), ('30Nov', 70.53, 71.32), ('1Dec', 71.13, 72.48), ('2Dec', 71.92, 72.41), ('3Dec', 72.03, 70.46), ('4Dec', 70.94, 68.79)]
+D [('24Nov', 72.09, 71.99), ('25Nov', 72.07, 69.62), ('26Nov', 67.62, 70.38), ('27Nov', 71.25, 70.97), ('28Nov', 71.16, 71.59), ('29Nov', 70.68, 70.46), ('30Nov', 69.7, 71.32), ('1Dec', 72.23, 72.48), ('2Dec', 71.88, 72.41), ('3Dec', 72.53, 70.46), ('4Dec', 69.41, 68.79)]
+G [('24Nov', 71.51, 71.99), ('25Nov', 71.76, 69.62), ('26Nov', 68.77, 70.38), ('27Nov', 70.86, 70.97), ('28Nov', 71.0, 71.59), ('29Nov', 70.97, 70.46), ('30Nov', 70.11, 71.32), ('1Dec', 71.68, 72.48), ('2Dec', 71.9, 72.41), ('3Dec', 72.28, 70.46), ('4Dec', 70.18, 68.79)]
+
+Tomorrow forecast from winning method F (live 4 Dec price 67.07 as today):
+last five closes [71.32, 72.48, 72.41, 70.46, 67.07] -> midpoint 69.78
+Method C2 (5d MA, live): 70.24
+Method D forecast: 67.07*(1+1.2*-0.034) = 64.33
+3 Dec low implied from 24h +4.486% at 67.07: 64.19
